@@ -2733,8 +2733,9 @@ footer {
 
 /* Team Grid */
 .team-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 30px;
   width: 100%;
 }
@@ -2753,6 +2754,9 @@ footer {
   text-align: center;
   overflow: hidden;
   z-index: 1;
+  flex: 1 1 280px;
+  max-width: 350px;
+  width: 100%;
 }
 
 .team-card::before {
